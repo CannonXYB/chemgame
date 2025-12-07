@@ -18,6 +18,12 @@ day5.style.opacity = 0;
 
 let intervalID = setInterval(op_plus, 50);
 
+let time = []
+
+for (let i = 0; i < scale; i++){
+    time[i] = 2*i+1
+}
+
 var count = 0;
 var i = 0;
 var interval = 20;
