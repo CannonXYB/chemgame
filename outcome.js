@@ -13,7 +13,7 @@ btn.onclick = function(){
         else if (strength < 5){
             window.location.href = "./conditions/str_too_low.html"
         }
-        else if (agi < 5){
+        else if (agility < 5){
             window.location.href = "./conditions/agi_too_low.html"
         }
         else if (san < 5){
