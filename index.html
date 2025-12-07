@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>重生之我在北大花园做实验</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="images/x-icon">
+    <link href="https://unpkg.com/nes.css@latest/css/nes.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="wrap_header">
+        <div class="Top_header">
+            <div class="title">
+                人生重启游戏
+                <div class="copyright">Created by Yinbin Xiao and Jinkang Jin Group</div>
+            </div>    
+        </div>
+        <div class="main_header">
+            <a href="index.html">
+                <img src="./images/logo2.png" alt="">
+            </a>
+        </div>
+    </header>
+
+    <div class="properties">
+        <div class="grid_item">
+            <img src="./images/智慧.svg" width="200px">
+        </div>
+        <div class="grid_item"></div>
+        <div class="grid_item">
+            <img src="./images/力量.svg" width="200px">
+        </div>
+        <div class="grid_item">
+            <!--<label for="wisdom">智力：</label>-->
+            <input type="number" id="wisdom" class="nes-input" placeholder="请输入智力值：">
+        </div>
+        <div class="grid_item"></div>
+        <div class="grid_item">
+            <input type="number" id="strength" class="nes-input" placeholder="请输入力量值：">
+        </div>
+        <div class="grid_item">
+            <img src="./images/敏捷.svg" width="200px">
+        </div>
+        <div class="grid_item"></div> 
+        <div class="grid_item">
+            <img src="./images/san.png" width="200px">
+        </div>
+        <div class="grid_item">
+            <input type="number" id="agility" class="nes-input" placeholder="请输入敏捷值：">
+        </div>
+        <div class="grid_item"></div>
+        <div class="grid_item">
+            <input type="number" id="san" class="nes-input" placeholder="请输入san值：">
+        </div>
+        <div class="grid_item"></div>
+        <div class="grid_item"></div>
+        <div class="grid_item"></div>
+    </div>
+
+    <div class="hint">
+        注：输入值必须为非负整数，且四项之和等于100。
+    </div>
+
+    <div class="button">
+        <button id="start" class="nes-btn is-primary">Restart Your Life</button>
+    </div>
+
+    <span class="bg">
+        <canvas id="canvas"></canvas>
+    </span>    <!--放一个背景-->
+    
+
+    <script src="./particles.js"></script>
+    <script src="./outcome.js"></script>
+</body>
+</html>
