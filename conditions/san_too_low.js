@@ -24,10 +24,7 @@ var count = 0;
 var i = 0;
 var interval = 20;
 var rate = Math.random()
-var skip3 = 1
 
-if (rate < 0.2)
-    skip3 = 0
 
 let time = []
 
@@ -35,11 +32,6 @@ for (let i = 0; i < scale; i++){
     time[i] = 2*i+1
 }
 
-if (skip3 === 1){
-    for (let i = 2; i < scale; i++){
-        time[i] = time[i] - 2
-    }
-}
 
 console.log(Math.random())
 function op_plus() {
