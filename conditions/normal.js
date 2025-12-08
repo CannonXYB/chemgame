@@ -357,7 +357,7 @@ function op_plus() {
         day2.style.display = "block";
         if (change[1]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.45){
                 daily("inc1","inc1_exp");
             }
             else if(r<0.9){
@@ -378,7 +378,7 @@ function op_plus() {
         day3.style.display = "block";
         if (change[2]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.45){
                 daily("inc2","inc2_exp");
             }
             else if(r<0.9){
@@ -399,7 +399,7 @@ function op_plus() {
         day4.style.display = "block";
         if (change[3]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.45){
                 daily("inc3","inc3_exp");
             }
             else if(r<0.9){
@@ -420,7 +420,7 @@ function op_plus() {
         day5.style.display = "block";
         if (change[4]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc4","inc4_exp");
             }
             else if(r<0.9){
@@ -441,7 +441,7 @@ function op_plus() {
         day6.style.display = "block";
         if (change[5]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc5","inc5_exp");
             }
             else if(r<0.9){
@@ -462,7 +462,7 @@ function op_plus() {
         day7.style.display = "block";
         if (change[6]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc6","inc6_exp");
             }
             else if(r<0.9){
@@ -483,7 +483,7 @@ function op_plus() {
         day8.style.display = "block";
         if (change[7]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc7","inc7_exp");
             }
             else if(r<0.9){
@@ -504,7 +504,7 @@ function op_plus() {
         day9.style.display = "block";
         if (change[8]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc8","inc8_exp");
             }
             else if(r<0.9){
@@ -525,7 +525,7 @@ function op_plus() {
         day10.style.display = "block";
         if (change[9]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc9","inc9_exp");
             }
             else if(r<0.9){
@@ -546,7 +546,7 @@ function op_plus() {
         day11.style.display = "block";
         if (change[10]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc10","inc10_exp");
             }
             else if(r<0.9){
@@ -567,7 +567,7 @@ function op_plus() {
         day12.style.display = "block";
         if (change[11]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc11","inc11_exp");
             }
             else if(r<0.9){
@@ -588,7 +588,7 @@ function op_plus() {
         day13.style.display = "block";
         if (change[12]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc12","inc12_exp");
             }
             else if(r<0.9){
@@ -609,7 +609,7 @@ function op_plus() {
         day14.style.display = "block";
         if (change[13]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc13","inc13_exp");
             }
             else if(r<0.9){
@@ -630,7 +630,7 @@ function op_plus() {
         day15.style.display = "block";
         if (change[14]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc14","inc14_exp");
             }
             else if(r<0.9){
@@ -651,7 +651,7 @@ function op_plus() {
         day16.style.display = "block";
         if (change[15]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc15","inc15_exp");
             }
             else if(r<0.9){
@@ -672,7 +672,7 @@ function op_plus() {
         day17.style.display = "block";
         if (change[16]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc16","inc16_exp");
             }
             else if(r<0.9){
@@ -693,7 +693,7 @@ function op_plus() {
         day18.style.display = "block";
         if (change[17]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc17","inc17_exp");
             }
             else if(r<0.9){
@@ -714,7 +714,7 @@ function op_plus() {
         day19.style.display = "block";
         if (change[18]===0){
             r = Math.random()
-            if(r<0.7){
+            if(r<0.55){
                 daily("inc18","inc18_exp");
             }
             else if(r<0.9){
