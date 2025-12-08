@@ -337,7 +337,7 @@ function ending(ending){
 function op_plus() {
     count += 1;
     end = 0
-    if (small_sum > 8 || big_sum > 3){
+    if (small_sum >= 6 || big_sum >= 2){
         end = 1
     }
     if (end===1){
