@@ -341,7 +341,10 @@ function op_plus() {
         end = 1
     }
     if (end===1){
-        ending("ending")
+        if (change[19]===0){
+            ending("ending");
+            change[19] = 1 
+        }
         day20.style.display = "block";
         day20.style.opacity = 1;
         back.style.display = "block";
