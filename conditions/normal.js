@@ -20,7 +20,6 @@ var day19 = document.getElementById("day19");
 var day20 = document.getElementById("day20");
 var back = document.getElementById("back");
 
-
 day1.style.opacity = 0;
 day2.style.display = "none";
 day2.style.opacity = 0;
@@ -77,6 +76,213 @@ for (let i = 0; i < scale; i++){
 }
 
 let intervalID = setInterval(op_plus, 50);
+var achieve = 0
+
+var ach = "ﾚ(ﾟ∀ﾟ;)ﾍ=З=З=З     "
+/*
+ 0：导师的认可
+ 1：咖啡超新星
+ 2：火龙卷术士
+*/
+for (let i = 0; i < 2; i++){
+    ach[i] = 0
+}
+
+function ach_reco(r_ach){
+    if (r<0.1)
+        return "、咖啡因“超新星”"
+    else if (r<0.2)
+        return "、行走的绿巨人"
+    else if (r<0.3)
+        return "、火龙卷召唤术士"
+    else if (r<0.4)
+        return "、手套“无限续杯”大师"
+    else if (r<0.5)
+        return "“、漩涡鸣人”忍者学员"
+    else if (r<0.7)
+        return "、初猜“赌徒”"
+    else if (r<0.8)
+        return "、Conda“平行宇宙学家”"
+    else if (r<0.9)
+        return "、基组“玄学信徒”"
+    else 
+        return "、AI“特训带师”"
+}
+
+function achievement(inc,inc_exp){
+    r = Math.random()
+    if (r<0.1){
+        var newInc = document.createTextNode('通宵三天，你决定喝旋转蒸发仪浓缩后的咖啡提神：');
+        var newInc_exp = document.createTextNode('选择远超安全温度的加热水浴，并且因为赶时间，把转速调到最高，咖啡溶液因暴沸和离心力作用，像喷泉一样从瓶口喷涌而出。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.2){
+        var newInc = document.createTextNode('生物实验需要荧光染料，你看到说明书提示需避光、戴手套：');
+        var newInc_exp = document.createTextNode('你觉得太麻烦，只戴了一层薄乳胶手套，并且在普通照明下使用大量染料，手上的黄绿色持续了三周。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.3){
+        var newInc = document.createTextNode('做了一整天实验，刚拿回已经冷了很久的外卖的你饿得头昏眼花：');
+        var newInc_exp = document.createTextNode('发现隔壁师弟正在通风橱用加热器，你顺手把外卖放上面热一下，不料外卖袋子开始冒烟。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.4){
+        var newInc = document.createTextNode('每次做完实验，你都习惯把手套翻面放在实验台上用于下一轮实验：');
+        var newInc_exp = document.createTextNode('手套用久了老化发粘，不仅臭而且油，这个实验台别人避之不及。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.5){
+        var newInc = document.createTextNode('等待聚合反应完成的时候，习惯戴墨镜的你顺手提起了你的护目镜：');
+        var newInc_exp = document.createTextNode('对着通风橱欣赏自己帅气的面庞时候，被实验室安全员抓个正着。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.7){
+        var newInc = document.createTextNode('你修改了各类参数，但是始终无法得到很好的计算结果：');
+        var newInc_exp = document.createTextNode('气急败坏的你开始质疑内置的初猜的合理性，并狠狠诋毁开发人员。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.8){
+        var newInc = document.createTextNode('平时喜欢把所有python库都放在总的环境变量里面：');
+        var newInc_exp = document.createTextNode('每隔一段时间你都会被各类库的不兼容报错折腾得心态爆炸，实验室总计因此损失两台显示器。');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else if (r<0.9){
+        var newInc = document.createTextNode('你修改了各种泛函基组，但是始终无法得到很好的计算结果：');
+        var newInc_exp = document.createTextNode('但你认为自己的理论无懈可击，不断说服自己肯定是因为基组出了问题');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    else{
+        // var newInc = document.createTextNode('导师认为你的工作效率有点低，现场指导使用方法并劝说你多用AI：');
+        // var newInc_exp = document.createTextNode('你听信了导师的忠告，让AI帮你写pyscf代码，然后发现debug的时间远远超出你写代码的时间。');
+        var newInc = document.createTextNode('在你安装完losc库之后，要让python能够导入losc库：');
+        var newInc_exp = document.createTextNode('你听从的百度的建议，但根据自己理解修改了~/.bashrc文件，大成功！');
+        document.getElementById(inc).replaceChild(newInc, document.getElementById(inc).firstChild);
+        document.getElementById(inc_exp).replaceChild(newInc_exp,document.getElementById(inc_exp).firstChild);
+    }
+    return r
+}
+
+function alert_ach(r){
+    if (r<0.1){
+        Swal.fire({
+            title: '获得称号: 咖啡因“超新星”',
+            text: '请不要偷偷用旋蒸仪浓缩咖啡了',
+            icon: 'warning',
+            confirmButtonText: '以后一定好好睡觉',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if (r<0.2){
+        Swal.fire({
+            title: '获得称号: 行走的绿巨人',
+            text: '做实验前请认真阅读说明书，并做好防护',
+            icon: 'warning',
+            confirmButtonText: '再也不敢了呜呜呜~',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.3){
+        Swal.fire({
+            title: '获得称号: 火龙卷召唤术士',
+            text: '请不要在通风橱里煮火锅或加热外卖',
+            icon: 'warning',
+            confirmButtonText: '我只是太饿了…',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.4){
+        Swal.fire({
+            title: '获得称号: 手套“无限续杯”大师',
+            text: '同一双手套不可以横跨数日实验',
+            icon: 'warning',
+            confirmButtonText: '师兄：不用帮导师省经费！',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.5){
+        Swal.fire({
+            title: '获得称号: “漩涡鸣人”忍者学员',
+            text: '护目镜戴在额头上不具备任何防护功能',
+            icon: 'warning',
+            confirmButtonText: '我马上戴好！',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.7){
+        Swal.fire({
+            title: '获得称号: 初猜“赌徒”',
+            text: '把 initial guess 交给命运是一种勇气',
+            icon: 'warning',
+            confirmButtonText: 'Huckel 也许可以？',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.8){
+        Swal.fire({
+            title: '获得称号: Conda“平行宇宙学家”',
+            text: 'base 环境不等于万能环境',
+            icon: 'warning',
+            confirmButtonText: '那我新建一个…',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else if(r<0.9){
+        Swal.fire({
+            title: '获得称号: 基组“玄学信徒”',
+            text: '换基组不是万能的，但（不收敛时）不换是万万不能的',
+            icon: 'warning',
+            confirmButtonText: '我看sto-3g也算清秀',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+    else{
+        Swal.fire({
+            // title: '获得称号: AI“特训带师”',
+            // text: '我们要少写代码，但是要让AI多写代码',
+            title: '获得称号：电脑环境配置糕手',
+            text: '请不要在根目录随意修改.bashrc文件',
+            icon: 'warning',
+            // confirmButtonText: '怎么又是屎山代码',
+            confirmButtonText: '百度叫我这么做的',
+            confirmButtonColor: '#3085d6',
+            background: '#f9fafb',
+            color: '#374151',
+            backdrop: 'rgba(0,0,0,0.4)',
+        })
+    }
+}
 
 function daily(inc,inc_exp){
     r = Math.random()
@@ -337,7 +543,7 @@ function ending(ending){
 function op_plus() {
     count += 1;
     end = 0
-    if (small_sum >= 6 || big_sum >= 2){
+    if (small_sum >= 10 || big_sum >= 3){
         end = 1
     }
     if (end===1){
@@ -352,6 +558,21 @@ function op_plus() {
     }
     if (day1.style.opacity < 1 && end === 0) {
         day1.style.opacity = parseFloat(day1.style.opacity) + 0.05;
+        if (day1.style.opacity == 0.95){
+            Swal.fire({
+                title: '获得称号：导师的认可',
+                text: '公若不弃，我愿拜为义父',
+                icon: 'success',
+                confirmButtonText: '拜入门下',
+                confirmButtonColor: '#3085d6',
+                background: '#f9fafb',
+                color: '#374151',
+                backdrop: 'rgba(0,0,0,0.4)',
+            })
+            console.log(ach)
+            ach += '导师的认可'
+            console.log(ach)
+        }
     }
     if (day2.style.display === "none" && count > (time[0]+1)*interval && end === 0) {
         day2.style.display = "block";
@@ -374,6 +595,7 @@ function op_plus() {
     if (day2.style.opacity < 1 && count > time[1]*interval && end === 0) {
         day2.style.opacity = parseFloat(day2.style.opacity) + 0.05;
     }
+
     if (day3.style.display === "none" && count > (time[1]+1)*interval && end === 0) {
         day3.style.display = "block";
         if (change[2]===0){
@@ -399,12 +621,21 @@ function op_plus() {
         day4.style.display = "block";
         if (change[3]===0){
             r = Math.random()
-            if(r<0.45){
+            console.log(r)
+            if(r<0.15){
                 daily("inc3","inc3_exp");
             }
-            else if(r<0.9){
+            else if(r<0.25){
                 small("inc3","inc3_exp")
                 small_sum += 1
+            }
+            else if(r<0.95){
+                console.log("achievement")
+                achieve = 1
+                r_ach = achievement("inc3","inc3_exp")
+                small_sum += 1
+                ach += ach_reco(r_ach)
+                console.log(ach)
             }
             else{
                 big("inc3","inc3_exp")
@@ -415,6 +646,10 @@ function op_plus() {
     }
     if (day4.style.opacity < 1 && count > time[3]*interval && end === 0) {
         day4.style.opacity = parseFloat(day4.style.opacity) + 0.05;
+        if (day4.style.opacity > 0.8 && achieve === 1){
+            alert_ach(r_ach)
+            achieve = 0
+        }
     }
     if (day5.style.display === "none" && count > (time[3]+1)*interval && end === 0) {
         day5.style.display = "block";
@@ -504,12 +739,20 @@ function op_plus() {
         day9.style.display = "block";
         if (change[8]===0){
             r = Math.random()
-            if(r<0.55){
+            if(r<0.15){
                 daily("inc8","inc8_exp");
             }
-            else if(r<0.9){
+            else if(r<0.25){
                 small("inc8","inc8_exp")
                 small_sum += 1
+            }
+            else if(r<0.95){
+                console.log("achievement")
+                achieve = 1
+                r_ach = achievement("inc8","inc8_exp")
+                small_sum += 1
+                ach += ach_reco(r_ach)
+                console.log(ach)
             }
             else{
                 big("inc8","inc8_exp")
@@ -520,6 +763,10 @@ function op_plus() {
     }
     if (day9.style.opacity < 1 && count > time[8]*interval && end === 0) {
         day9.style.opacity = parseFloat(day9.style.opacity) + 0.05;
+        if (day9.style.opacity > 0.8 && achieve === 1){
+            alert_ach(r_ach)
+            achieve = 0
+        }
     }
     if (day10.style.display === "none" && count > (time[8]+1)*interval && end === 0) {
         day10.style.display = "block";
@@ -609,12 +856,20 @@ function op_plus() {
         day14.style.display = "block";
         if (change[13]===0){
             r = Math.random()
-            if(r<0.55){
+            if(r<0.20){
                 daily("inc13","inc13_exp");
             }
-            else if(r<0.9){
+            else if(r<0.40){
                 small("inc13","inc13_exp")
                 small_sum += 1
+            }
+            else if(r<0.90){
+                console.log("achievement")
+                achieve = 1
+                r_ach = achievement("inc13","inc13_exp")
+                small_sum += 1
+                ach += ach_reco(r_ach)
+                console.log(ach)
             }
             else{
                 big("inc13","inc13_exp")
@@ -625,6 +880,10 @@ function op_plus() {
     }
     if (day14.style.opacity < 1 && count > time[13]*interval && end === 0) {
         day14.style.opacity = parseFloat(day14.style.opacity) + 0.05;
+        if (day14.style.opacity > 0.8 && achieve === 1){
+            alert_ach(r_ach)
+            achieve = 0
+        }
     }
     if (day15.style.display === "none" && count > (time[13]+1)*interval && end === 0) {
         day15.style.display = "block";
@@ -735,8 +994,10 @@ function op_plus() {
         day20.style.display = "block";
         var newending = document.createTextNode('恭喜你，你通过了毕业答辩！')
         var newcomment = document.createTextNode('Congratulation!')
+        var achievement_ccls = document.createTextNode('累计获得称号：'+ ach)
         document.getElementById("ending").replaceChild(newending, document.getElementById("ending").firstChild);
         document.getElementById("comment").replaceChild(newcomment, document.getElementById("comment").firstChild);
+        document.getElementById("achievement").replaceChild(achievement_ccls, document.getElementById("achievement").firstChild);
     }
     if (day20.style.opacity < 1 && count > time[19]*interval && end === 0) {
         day20.style.opacity = parseFloat(day20.style.opacity) + 0.05;
