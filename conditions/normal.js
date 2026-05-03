@@ -98,7 +98,7 @@ function ach_reco(r_ach){
     else if (r<0.4)
         return "、手套“无限续杯”大师"
     else if (r<0.5)
-        return "“、漩涡鸣人”忍者学员"
+        return "、“漩涡鸣人”忍者学员"
     else if (r<0.7)
         return "、初猜“赌徒”"
     else if (r<0.8)
